@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://outset-vtt.gg/"><img src="outset-banner.jpg" alt="Outset: Your next adventure awaits. A full-featured 3D web VTT." width="720"></a>
+  <a href="https://outset-vtt.gg/"><img src="outset-banner.jpg" alt="Outset. The AI Native RPG Tabletop. Three adventurers face an ivory dragon on a ruined bridge." width="720"></a>
 </p>
 
 <h3 align="center">Explore your vision. Bring friends.</h3>
